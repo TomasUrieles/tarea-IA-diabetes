@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Diabetes Predictor",
+    "slug": "diabetes-predictor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "diabetes",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "ios", "web"],
+    "android": {
+      "package": "com.tomasurieles.diabetespredictor",
+      "permissions": [],
+      "intentFilters": [],
+      "usesCleartextTraffic": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "diabetes-predictor-uuid"
+      }
+    }
+  }
+}
